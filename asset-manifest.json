@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/escaperoom/static/css/main.5457bd76.css",
+    "main.js": "/escaperoom/static/js/main.fab31e46.js",
+    "index.html": "/escaperoom/index.html",
+    "main.5457bd76.css.map": "/escaperoom/static/css/main.5457bd76.css.map",
+    "main.fab31e46.js.map": "/escaperoom/static/js/main.fab31e46.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5457bd76.css",
+    "static/js/main.fab31e46.js"
+  ]
+}
