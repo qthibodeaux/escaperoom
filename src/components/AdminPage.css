@@ -1,0 +1,267 @@
+/* ============================================
+   ADMIN / CHEAT SHEET PAGE STYLES
+   Clean, scannable reference for room operators
+   ============================================ */
+
+.admin-page {
+  position: fixed;
+  inset: 0;
+  z-index: 10001;
+  background: var(--bg-primary);
+  overflow-y: auto;
+}
+
+.admin-page__content {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 60px 20px 40px;
+}
+
+/* Header */
+.admin-page__header {
+  position: relative;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.admin-page__title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--memory-bright);
+  margin: 0;
+}
+
+.admin-page__subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.admin-page__close {
+  position: absolute;
+  top: 0;
+  right: 50px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.admin-page__close:hover {
+  border-color: var(--memory-primary);
+  color: var(--memory-primary);
+}
+
+/* Room */
+.admin-page__room {
+  margin-bottom: 28px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.admin-page__room-header {
+  padding: 16px 18px;
+  background: rgba(212, 165, 212, 0.06);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.admin-page__room-title {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.admin-page__room-subtitle {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Puzzle list */
+.admin-page__puzzle-list {
+  padding: 12px;
+}
+
+.admin-page__puzzle {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.admin-page__puzzle:last-child {
+  border-bottom: none;
+}
+
+.admin-page__puzzle-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.admin-page__puzzle-num {
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--memory-bright);
+  background: rgba(212, 165, 212, 0.1);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.admin-page__puzzle-name {
+  flex: 1;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.admin-page__puzzle-code {
+  padding: 4px 10px;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--alert-success);
+  background: rgba(165, 212, 165, 0.1);
+  border: 1px solid rgba(165, 212, 165, 0.25);
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.admin-page__puzzle-code--text {
+  color: var(--memory-bright);
+  background: rgba(212, 165, 212, 0.1);
+  border-color: rgba(212, 165, 212, 0.25);
+}
+
+/* Details */
+.admin-page__puzzle-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-left: 36px;
+}
+
+.admin-page__detail {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.admin-page__detail-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  min-width: 56px;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.admin-page__detail-value {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+  word-break: break-word;
+}
+
+.admin-page__detail-value--highlight {
+  color: var(--memory-bright);
+  font-weight: 500;
+}
+
+.admin-page__detail-value--none {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.admin-page__video-link {
+  margin-left: 6px;
+  color: var(--memory-primary);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.admin-page__video-link:hover {
+  text-decoration: underline;
+}
+
+/* Reward */
+.admin-page__reward {
+  padding: 12px 18px;
+  background: rgba(165, 212, 165, 0.04);
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.admin-page__reward-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.admin-page__reward-text {
+  font-size: 0.85rem;
+  color: var(--alert-success);
+  font-style: italic;
+}
+
+/* Video list */
+.admin-page__video-list {
+  padding: 12px;
+}
+
+.admin-page__video-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.admin-page__video-item:last-child {
+  border-bottom: none;
+}
+
+.admin-page__video-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.admin-page__video-url {
+  font-size: 0.75rem;
+  color: var(--memory-primary);
+  word-break: break-all;
+  text-decoration: none;
+}
+
+.admin-page__video-url:hover {
+  text-decoration: underline;
+}
+
+.admin-page__video-url--missing {
+  color: var(--text-muted);
+  font-style: italic;
+}

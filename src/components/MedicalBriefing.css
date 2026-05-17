@@ -1,0 +1,53 @@
+/* ============================================
+   MEDICAL BRIEFING STYLES → MEMORY BRIEFING
+   Soft, dreamy, story-like
+   ============================================ */
+
+.medical-briefing {
+  width: 100%;
+  padding: 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+  min-height: 0;
+}
+
+/* Header — soft divider */
+.medical-briefing__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.medical-briefing__header-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-memory), transparent);
+}
+
+.medical-briefing__header-content {
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.medical-briefing__title {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-style: italic;
+  color: var(--memory-primary);
+  margin: 0;
+}
+
+.medical-briefing__subheader {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  letter-spacing: 0.08em;
+}

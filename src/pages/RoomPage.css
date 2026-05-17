@@ -1,0 +1,363 @@
+/* ============================================
+   ROOM PAGE STYLES
+   Big fonts, big buttons, full-screen puzzles
+   ============================================ */
+
+.room-page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px 20px;
+  max-width: 520px;
+  margin: 0 auto;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Intro variant */
+.room-page--intro {
+  justify-content: flex-start;
+}
+
+/* Header */
+.room-page__header {
+  text-align: center;
+  flex-shrink: 0;
+  padding-top: 14px;
+  margin-bottom: 14px;
+}
+
+.room-page__room-num {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 6px 16px;
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: var(--memory-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  background: rgba(212, 165, 212, 0.06);
+  border: 1px solid var(--border-memory);
+  border-radius: 100px;
+}
+
+.room-page__title {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 6px;
+  line-height: 1.25;
+}
+
+.room-page__subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+/* Video */
+.room-page__video {
+  width: 100%;
+  flex-shrink: 0;
+  margin-bottom: 12px;
+}
+
+/* Briefing */
+.room-page__briefing {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+/* Start button */
+.room-page__start-btn {
+  width: 100%;
+  padding: 18px 20px;
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--bg-primary);
+  background: linear-gradient(135deg, var(--memory-primary), var(--heart-warm));
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+  min-height: 56px;
+}
+
+.room-page__start-btn:hover {
+  background: linear-gradient(135deg, var(--memory-bright), var(--memory-primary));
+  box-shadow: 0 0 24px rgba(212, 165, 212, 0.25);
+  transform: translateY(-1px);
+}
+
+/* Progress tracker */
+.room-page__progress {
+  width: 100%;
+  margin-bottom: 14px;
+  flex-shrink: 0;
+}
+
+.room-page__progress-track {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.room-page__progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  opacity: 0.35;
+  transition: opacity var(--transition-base);
+  flex: 1;
+  max-width: 90px;
+}
+
+.room-page__progress-step--solved,
+.room-page__progress-step--current {
+  opacity: 1;
+}
+
+.room-page__progress-dot {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-secondary);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: 50%;
+  transition: all var(--transition-base);
+}
+
+.room-page__progress-step--solved .room-page__progress-dot {
+  color: var(--bg-primary);
+  background: linear-gradient(135deg, var(--memory-primary), var(--heart-warm));
+  border-color: transparent;
+}
+
+.room-page__progress-step--current .room-page__progress-dot {
+  color: var(--memory-primary);
+  border-color: var(--memory-primary);
+  box-shadow: 0 0 0 3px rgba(212, 165, 212, 0.1);
+}
+
+.room-page__progress-label {
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-align: center;
+  line-height: 1.25;
+}
+
+.room-page__progress-step--solved .room-page__progress-label {
+  color: var(--memory-primary);
+}
+
+.room-page__progress-step--current .room-page__progress-label {
+  color: var(--text-secondary);
+}
+
+/* Puzzle card */
+.room-page__puzzle {
+  width: 100%;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.room-page__puzzle-header {
+  flex-shrink: 0;
+}
+
+.room-page__puzzle-num {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 4px;
+}
+
+.room-page__puzzle-name {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+  line-height: 1.25;
+}
+
+/* Video inside puzzle */
+.room-page__puzzle-video {
+  flex-shrink: 0;
+}
+
+.room-page__video-trigger-text {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-align: center;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+/* Continue button after video */
+.room-page__video-continue {
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.room-page__video-continue-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 18px 20px;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--bg-primary);
+  background: linear-gradient(135deg, var(--memory-primary), var(--heart-warm));
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  min-height: 56px;
+}
+
+.room-page__video-continue-btn:hover {
+  background: linear-gradient(135deg, var(--memory-bright), var(--memory-primary));
+  box-shadow: 0 0 24px rgba(212, 165, 212, 0.3);
+  transform: translateY(-1px);
+}
+
+/* Instruction */
+.room-page__puzzle-instruction {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+.room-page__puzzle-instruction p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.room-page__puzzle-input {
+  flex-shrink: 0;
+}
+
+/* Clue reveal */
+.room-page__clue {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Reward screen */
+.room-page--reward {
+  justify-content: center;
+  text-align: center;
+}
+
+.room-page__reward {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.room-page__reward-badge {
+  display: inline-block;
+  margin-bottom: 24px;
+  padding: 8px 20px;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--alert-success);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  background: rgba(165, 212, 165, 0.08);
+  border: 1px solid rgba(165, 212, 165, 0.2);
+  border-radius: 100px;
+}
+
+.room-page__reward-title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.room-page__reward-message {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+
+.room-page__reward-video {
+  width: 100%;
+  margin-bottom: 28px;
+}
+
+.room-page__reward-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 36px;
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--bg-primary);
+  background: linear-gradient(135deg, var(--memory-primary), var(--heart-warm));
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+  min-height: 56px;
+}
+
+.room-page__reward-btn:hover {
+  background: linear-gradient(135deg, var(--memory-bright), var(--memory-primary));
+  box-shadow: 0 0 24px rgba(212, 165, 212, 0.3);
+  transform: translateY(-1px);
+}
+
+/* Complete placeholder */
+.room-page__complete {
+  text-align: center;
+  padding: 32px;
+  color: var(--text-muted);
+  font-size: 1rem;
+}

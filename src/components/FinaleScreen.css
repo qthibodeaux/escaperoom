@@ -1,0 +1,510 @@
+/* ============================================
+   FINALE / WAKE-UP SCREEN STYLES
+   Memory theme — warm celebration, glowing heart
+   ============================================ */
+
+.finale-screen {
+  height: 100dvh;
+  max-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: var(--bg-primary);
+  overflow: hidden;
+}
+
+/* Heart Phase */
+.finale-screen__heart {
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.finale-screen__heart-badge {
+  display: inline-block;
+  margin-bottom: 28px;
+  padding: 10px 24px;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--alert-success);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  background: rgba(165, 212, 165, 0.1);
+  border: 1px solid rgba(165, 212, 165, 0.3);
+  border-radius: 100px;
+  animation: pulse-glow 1.5s ease infinite;
+  flex-shrink: 0;
+}
+
+.finale-screen__heart .memory-display {
+  margin-bottom: 32px;
+}
+
+.finale-screen__heart-pulse {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.finale-screen__heart-pulse-ring {
+  position: absolute;
+  inset: 0;
+  border: 2px solid var(--heart-warm);
+  border-radius: 50%;
+  opacity: 0;
+  animation: pulse-ring 2s ease-out infinite;
+}
+
+.finale-screen__heart-icon {
+  font-size: 2.2rem;
+  color: var(--heart-warm);
+  animation: heartbeat 1s ease infinite;
+  z-index: 1;
+}
+
+/* Summary Phase */
+.finale-screen__summary {
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.finale-screen__summary-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 6px;
+  width: 100%;
+}
+
+.finale-screen__summary-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-memory), transparent);
+}
+
+.finale-screen__summary-badge {
+  font-family: var(--font-serif);
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-style: italic;
+  color: var(--memory-primary);
+  white-space: nowrap;
+}
+
+.finale-screen__summary-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  letter-spacing: 0.05em;
+}
+
+.finale-screen__summary-body {
+  text-align: left;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 20px 18px;
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+.finale-screen__summary-line-text {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  opacity: 0;
+  animation: fade-in-up 0.4s ease forwards;
+}
+
+.finale-screen__summary-line-text--spacer {
+  min-height: 0.5em;
+}
+
+.finale-screen__summary-stamp {
+  margin-top: 20px;
+}
+
+.finale-screen__stamp-mark {
+  display: inline-block;
+  padding: 12px 32px;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--alert-success);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  border: 2px solid var(--alert-success);
+  border-radius: 4px;
+  transform: rotate(-2deg);
+  box-shadow: 0 0 16px rgba(165, 212, 165, 0.15);
+}
+
+/* Awake Phase */
+.finale-screen__awake {
+  text-align: center;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.finale-screen__awake-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  line-height: 1;
+}
+
+.finale-screen__awake-title {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.finale-screen__awake-text {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-bottom: 12px;
+}
+
+.finale-screen__awake-text--secondary {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.finale-screen__awake-btn {
+  margin-top: 28px;
+  padding: 18px 48px;
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--bg-primary);
+  background: var(--memory-primary);
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+  min-height: 56px;
+  box-shadow: 0 4px 20px rgba(212, 165, 212, 0.3);
+}
+
+.finale-screen__awake-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 28px rgba(212, 165, 212, 0.4);
+}
+
+/* Drawer Phase */
+.finale-screen__drawer {
+  text-align: center;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.finale-screen__drawer-icon {
+  font-size: 3.5rem;
+  margin-bottom: 24px;
+  line-height: 1;
+  animation: bounce 2s ease infinite;
+}
+
+.finale-screen__drawer-title {
+  font-family: var(--font-serif);
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.finale-screen__drawer-text {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-bottom: 12px;
+}
+
+.finale-screen__drawer-text--secondary {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.finale-screen__drawer-btn {
+  margin-top: 28px;
+  padding: 18px 48px;
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--bg-primary);
+  background: var(--memory-primary);
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+  min-height: 56px;
+  box-shadow: 0 4px 20px rgba(212, 165, 212, 0.3);
+}
+
+.finale-screen__drawer-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 28px rgba(212, 165, 212, 0.4);
+}
+
+/* Profile Phase — THE CLIMAX */
+.finale-screen__profile {
+  width: 100%;
+  max-width: 460px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-y: auto;
+  padding: 20px 0;
+}
+
+.finale-screen__profile-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 6px;
+  width: 100%;
+  max-width: 380px;
+}
+
+.finale-screen__profile-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-memory), transparent);
+}
+
+.finale-screen__profile-badge {
+  font-family: var(--font-serif);
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-style: italic;
+  color: var(--memory-primary);
+  white-space: nowrap;
+}
+
+.finale-screen__profile-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  letter-spacing: 0.05em;
+}
+
+.finale-screen__profile-sections {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.finale-screen__profile-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 20px 16px;
+  text-align: left;
+}
+
+.finale-screen__profile-section-title {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--memory-bright);
+  margin: 0 0 8px;
+}
+
+.finale-screen__profile-section-note {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin: 0 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.finale-screen__profile-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.finale-screen__profile-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: rgba(212, 165, 212, 0.04);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+}
+
+.finale-screen__profile-field-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.finale-screen__profile-field-value {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.finale-screen__profile-traits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.finale-screen__profile-trait {
+  padding: 10px 18px;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--memory-bright);
+  background: rgba(212, 165, 212, 0.1);
+  border: 1px solid var(--border-memory);
+  border-radius: 100px;
+}
+
+.finale-screen__profile-message {
+  text-align: center;
+  max-width: 380px;
+  margin-bottom: 24px;
+}
+
+.finale-screen__profile-message-text {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.finale-screen__profile-message-text--secondary {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--memory-primary);
+}
+
+.finale-screen__profile-done-btn {
+  padding: 16px 36px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--bg-primary);
+  background: var(--memory-primary);
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+  min-height: 52px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 20px rgba(212, 165, 212, 0.3);
+}
+
+.finale-screen__profile-done-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 28px rgba(212, 165, 212, 0.4);
+}
+
+/* Keepsake Phase */
+.finale-screen__keepsake {
+  text-align: center;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.finale-screen__keepsake-icon {
+  font-size: 3.5rem;
+  margin-bottom: 24px;
+  line-height: 1;
+  animation: bounce 2s ease infinite;
+}
+
+.finale-screen__keepsake-title {
+  font-family: var(--font-serif);
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.finale-screen__keepsake-text {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-bottom: 12px;
+}
+
+.finale-screen__keepsake-text--secondary {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.finale-screen__keepsake-hearts {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 28px 0;
+  font-size: 1.6rem;
+}
+
+.finale-screen__keepsake-hearts span {
+  color: var(--heart-warm);
+  animation: heartbeat 1.2s ease infinite;
+}
+
+.finale-screen__keepsake-hearts span:nth-child(2) { animation-delay: 0.2s; }
+.finale-screen__keepsake-hearts span:nth-child(3) { animation-delay: 0.4s; }
+
+.finale-screen__reset-btn {
+  padding: 16px 36px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+  min-height: 52px;
+}
+
+.finale-screen__reset-btn:hover {
+  border-color: var(--memory-primary);
+  color: var(--memory-primary);
+}

@@ -1,0 +1,96 @@
+/* ============================================
+   EKG / VITALS DISPLAY STYLES
+   Big, readable, compact for sticky bar
+   ============================================ */
+
+.ekg-display {
+  width: 100%;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.ekg-display--compact {
+  border: none;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* Vitals readout */
+.ekg-vitals {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.ekg-display--compact .ekg-vitals {
+  padding: 4px 0;
+  border-bottom: none;
+}
+
+.ekg-vitals__row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.ekg-vitals__row--secondary {
+  margin-top: 4px;
+  gap: 14px;
+}
+
+.ekg-display--compact .ekg-vitals__row--secondary {
+  display: none;
+}
+
+.ekg-vitals__label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.ekg-vitals__value {
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--ekg-primary);
+  letter-spacing: -0.02em;
+}
+
+.ekg-vitals__value--secondary {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.ekg-vitals__status {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Canvas */
+.ekg-canvas-wrap {
+  position: relative;
+  width: 100%;
+  height: 60px;
+  background: var(--bg-primary);
+}
+
+.ekg-display--compact .ekg-canvas-wrap {
+  height: 40px;
+}
+
+.ekg-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

@@ -1,0 +1,132 @@
+/* ============================================
+   INTRO PAGE STYLES
+   Memory theme — dreamy, warm, personal
+   ============================================ */
+
+.intro-page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px 20px;
+  max-width: 520px;
+  margin: 0 auto;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Top section — dreamy title */
+.intro-page__dream {
+  text-align: center;
+  flex-shrink: 0;
+  padding-top: 20px;
+  margin-bottom: 16px;
+}
+
+.intro-page__dream-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+  margin-bottom: 10px;
+  opacity: 0.7;
+  animation: float 4s ease-in-out infinite;
+}
+
+.intro-page__dream-title {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--memory-bright);
+  margin: 0 0 6px;
+  line-height: 1.2;
+}
+
+.intro-page__dream-subtitle {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* Film frame — Jessica's name */
+.intro-page__film-frame {
+  width: 100%;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 24px 20px;
+  margin-bottom: 16px;
+  text-align: center;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.intro-page__film-frame::before,
+.intro-page__film-frame::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  height: 2px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--border-subtle) 0px,
+    var(--border-subtle) 8px,
+    transparent 8px,
+    transparent 14px
+  );
+}
+
+.intro-page__film-frame::before { top: 8px; }
+.intro-page__film-frame::after { bottom: 8px; }
+
+.intro-page__film-label {
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  margin-bottom: 12px;
+}
+
+.intro-page__film-name {
+  font-family: var(--font-serif);
+  font-size: 2.4rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.intro-page__film-name-prefix {
+  font-weight: 400;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.intro-page__film-status {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--alert-critical);
+  letter-spacing: 0.08em;
+}
+
+.intro-page__film-status-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: var(--alert-critical);
+  border-radius: 50%;
+  margin-right: 6px;
+  animation: pulse-glow 2s ease infinite;
+}
+
+/* Bottom section — briefing fills rest */
+.intro-page__bottom {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}

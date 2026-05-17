@@ -1,0 +1,103 @@
+/* ============================================
+   MEMORY DISPLAY STYLES
+   Soft heart that fills with light
+   ============================================ */
+
+.memory-display {
+  width: 100%;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.memory-display--compact {
+  border: none;
+  border-radius: 0;
+  background: transparent;
+}
+
+.memory-display__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  gap: 14px;
+}
+
+.memory-display--compact .memory-display__inner {
+  padding: 4px 0;
+}
+
+/* Heart */
+.memory-display__heart-wrap {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.memory-display__heart {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.memory-display__heart-bg {
+  fill: rgba(212, 165, 212, 0.1);
+  stroke: none;
+}
+
+.memory-display__heart-outline {
+  fill: none;
+  stroke: var(--memory-primary);
+  stroke-width: 1.2;
+  opacity: 0.5;
+}
+
+.memory-display__heart-fill {
+  transition: y 1.5s ease;
+}
+
+/* Pulse rings */
+.memory-display__pulse-ring {
+  position: absolute;
+  inset: -4px;
+  border: 1.5px solid var(--heart-warm);
+  border-radius: 50%;
+  opacity: 0;
+  animation: pulse-ring 2s ease-out infinite;
+}
+
+/* Info */
+.memory-display__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.memory-display__label {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--memory-primary);
+  line-height: 1.1;
+}
+
+.memory-display__status {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.memory-display--compact .memory-display__label {
+  font-size: 1.15rem;
+}
+
+.memory-display--compact .memory-display__status {
+  font-size: 0.6rem;
+}

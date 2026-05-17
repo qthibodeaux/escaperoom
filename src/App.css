@@ -1,38 +1,69 @@
-.App {
-  text-align: center;
-}
+/* ============================================
+   APP-LEVEL STYLES
+   Memory theme — floating particles, soft glow
+   ============================================ */
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.app {
+  height: 100dvh;
+  max-height: 100dvh;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  background: var(--bg-primary);
+  position: relative;
+  overflow: hidden;
 }
 
-.App-link {
-  color: #61dafb;
+/* Floating particles background */
+.app::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(212, 165, 212, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(232, 165, 196, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(200, 180, 220, 0.04) 0%, transparent 60%);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Memory bar at top (replaces EKG) */
+.app__memory-bar {
+  flex-shrink: 0;
+  background: var(--bg-primary);
+  padding: 10px 16px 6px;
+  border-bottom: 1px solid var(--border-subtle);
+  z-index: 50;
+  position: relative;
+}
+
+.app__memory-bar .memory-display {
+  margin-bottom: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* Main content area */
+.app__content {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  z-index: 2;
+}
+
+/* Soft vignette */
+.app::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9998;
+  background: radial-gradient(
+    ellipse at center,
+    transparent 40%,
+    rgba(26, 20, 37, 0.5) 100%
+  );
 }

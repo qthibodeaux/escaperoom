@@ -1,0 +1,206 @@
+/* ============================================
+   MENU OVERLAY STYLES
+   Full-screen, dark, dreamy
+   ============================================ */
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(26, 20, 37, 0.95);
+  backdrop-filter: blur(12px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px 20px;
+  overflow-y: auto;
+}
+
+.menu-overlay__content {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Header */
+.menu-overlay__header {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.menu-overlay__title {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--memory-bright);
+  margin: 0;
+}
+
+.menu-overlay__subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Section */
+.menu-overlay__section {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.menu-overlay__section-title {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin: 0 0 12px;
+}
+
+/* Action buttons */
+.menu-overlay__action-btn,
+.menu-overlay__reset-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 14px 16px;
+  background: rgba(212, 165, 212, 0.06);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.menu-overlay__action-btn:hover {
+  background: rgba(212, 165, 212, 0.12);
+  border-color: var(--border-memory);
+}
+
+.menu-overlay__reset-btn {
+  background: rgba(232, 120, 120, 0.06);
+  border-color: rgba(232, 120, 120, 0.15);
+  color: var(--alert-critical);
+}
+
+.menu-overlay__reset-btn:hover {
+  background: rgba(232, 120, 120, 0.12);
+  border-color: var(--alert-critical);
+}
+
+.menu-overlay__action-icon {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.menu-overlay__action-label {
+  flex: 1;
+  text-align: left;
+}
+
+/* Chapter */
+.menu-overlay__chapter {
+  padding: 12px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  margin-bottom: 8px;
+  opacity: 0.5;
+  transition: opacity var(--transition-fast);
+}
+
+.menu-overlay__chapter--active {
+  opacity: 1;
+  border-color: var(--border-memory);
+}
+
+.menu-overlay__chapter--complete {
+  opacity: 1;
+  border-color: rgba(165, 212, 165, 0.2);
+}
+
+.menu-overlay__chapter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.menu-overlay__chapter-num {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.menu-overlay__chapter-progress {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+/* Puzzle list */
+.menu-overlay__puzzle-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.menu-overlay__puzzle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  transition: background var(--transition-fast);
+}
+
+.menu-overlay__puzzle--solved {
+  background: rgba(165, 212, 165, 0.06);
+}
+
+.menu-overlay__puzzle-dot {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-card);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.menu-overlay__puzzle--solved .menu-overlay__puzzle-dot {
+  color: var(--alert-success);
+  background: rgba(165, 212, 165, 0.1);
+}
+
+.menu-overlay__puzzle-name {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.menu-overlay__puzzle--solved .menu-overlay__puzzle-name {
+  color: var(--text-secondary);
+}
+
+/* Reset section */
+.menu-overlay__section--reset {
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+  background: transparent;
+  border: none;
+}

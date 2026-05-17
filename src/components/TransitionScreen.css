@@ -1,0 +1,206 @@
+/* ============================================
+   TRANSITION SCREEN STYLES
+   Memory theme — soft, warm, dreamy
+   ============================================ */
+
+.transition-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow: hidden;
+}
+
+/* Badge */
+.transition-screen__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 28px;
+  padding: 8px 18px;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--memory-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  background: rgba(212, 165, 212, 0.08);
+  border: 1px solid var(--border-memory);
+  border-radius: 100px;
+  flex-shrink: 0;
+}
+
+.transition-screen__badge-icon {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* Vitals phase */
+.transition-screen__vitals {
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.transition-screen__vitals .memory-display {
+  margin-bottom: 28px;
+}
+
+.transition-screen__message {
+  margin-bottom: 28px;
+}
+
+.transition-screen__title {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.transition-screen__sub {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* Progress bar */
+.transition-screen__progress {
+  width: 100%;
+}
+
+.transition-screen__progress-bar {
+  width: 100%;
+  height: 6px;
+  background: var(--bg-card);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.transition-screen__progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--memory-primary), var(--heart-warm));
+  border-radius: 3px;
+  transition: width 1.5s ease;
+  box-shadow: 0 0 10px rgba(212, 165, 212, 0.3);
+}
+
+.transition-screen__progress-label {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Video phase */
+.transition-screen__video {
+  width: 100%;
+  max-width: 460px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.transition-screen__video .video-player {
+  margin-bottom: 14px;
+}
+
+.transition-screen__skip {
+  padding: 10px 16px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--transition-fast);
+  flex-shrink: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+.transition-screen__skip:hover {
+  color: var(--memory-primary);
+}
+
+/* Done phase */
+.transition-screen__done {
+  text-align: center;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.transition-screen__done-icon {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(212, 165, 212, 0.1);
+  border: 2px solid var(--memory-primary);
+  border-radius: 50%;
+  font-size: 1.6rem;
+  color: var(--memory-primary);
+  box-shadow: 0 0 20px rgba(212, 165, 212, 0.15);
+  flex-shrink: 0;
+}
+
+.transition-screen__done-title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.transition-screen__done-text {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.transition-screen__continue-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 36px;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--bg-primary);
+  background: linear-gradient(135deg, var(--memory-primary), var(--heart-warm));
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+  min-height: 56px;
+}
+
+.transition-screen__continue-btn:hover {
+  background: linear-gradient(135deg, var(--memory-bright), var(--memory-primary));
+  box-shadow: 0 0 24px rgba(212, 165, 212, 0.3);
+  transform: translateY(-1px);
+}
+
+.transition-screen__continue-btn:active {
+  transform: translateY(0);
+}

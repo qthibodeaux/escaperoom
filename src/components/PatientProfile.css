@@ -1,0 +1,201 @@
+/* ============================================
+   PATIENT PROFILE STYLES
+   Full-screen, scrollable, dreamy
+   ============================================ */
+
+.patient-profile {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--bg-primary);
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.patient-profile__content {
+  max-width: 480px;
+  margin: 0 auto;
+  padding-bottom: 40px;
+}
+
+/* Header */
+.patient-profile__header {
+  position: relative;
+  text-align: center;
+  padding: 20px 0 16px;
+  margin-bottom: 20px;
+}
+
+.patient-profile__title {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--memory-bright);
+  margin: 0;
+}
+
+.patient-profile__subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.patient-profile__close {
+  position: absolute;
+  top: 0;
+  right: 50px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.patient-profile__close:hover {
+  border-color: var(--memory-primary);
+  color: var(--memory-primary);
+}
+
+/* Progress */
+.patient-profile__progress {
+  margin-bottom: 24px;
+}
+
+.patient-profile__progress-bar {
+  width: 100%;
+  height: 6px;
+  background: var(--bg-card);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.patient-profile__progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--memory-primary), var(--heart-warm));
+  border-radius: 3px;
+  transition: width 1s ease;
+  box-shadow: 0 0 10px rgba(212, 165, 212, 0.3);
+}
+
+.patient-profile__progress-label {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Section */
+.patient-profile__section {
+  margin-bottom: 24px;
+}
+
+.patient-profile__section-title {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Fields */
+.patient-profile__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  transition: all var(--transition-fast);
+}
+
+.profile-field--unlocked {
+  border-color: var(--border-memory);
+  background: rgba(212, 165, 212, 0.04);
+}
+
+.profile-field--new {
+  animation: pulse-glow 2s ease;
+  border-color: var(--memory-primary);
+}
+
+.profile-field__label {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  min-width: 100px;
+  flex-shrink: 0;
+}
+
+.profile-field__value {
+  flex: 1;
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.profile-field--unlocked .profile-field__value {
+  color: var(--text-primary);
+}
+
+.profile-field__badge {
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: var(--bg-primary);
+  background: var(--memory-primary);
+  padding: 3px 8px;
+  border-radius: 100px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  animation: pulse-glow 2s ease infinite;
+}
+
+/* Traits */
+.patient-profile__traits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.profile-trait {
+  padding: 8px 16px;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--text-muted);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 100px;
+  transition: all var(--transition-fast);
+}
+
+.profile-trait--unlocked {
+  color: var(--memory-bright);
+  border-color: var(--border-memory);
+  background: rgba(212, 165, 212, 0.08);
+}
+
+.profile-trait--new {
+  animation: pulse-glow 2s ease;
+  border-color: var(--memory-primary);
+}
